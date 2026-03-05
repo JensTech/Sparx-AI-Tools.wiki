@@ -3,5 +3,5 @@
 ## This wiki will contain useful information on how to use the Sparx AI Tools extension 
 
 ## Table of content
-1. Home
+1. [Home](#)
 2. [Installation](url)
