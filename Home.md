@@ -4,4 +4,4 @@
 
 ## Table of content
 1. [Home](#)
-2. [Installation](url)
+2. [Installation](Installation)
